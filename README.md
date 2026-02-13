@@ -50,31 +50,27 @@ All other actions are handled through inline buttons.
 
 ---
 
-## Crypto Support
+## Support my projects
 
-If you want to support the development of tf_game:
+If you want to support the development, here are my crypto addresses:
 
+### 🌐 EVM (ETH / USDT / BNB / MATIC)
+0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF
 
-EVM (ETH / USDT / BNB / MATIC) 0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF
+### ⚡️ Solana
+3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq
 
-Solana 3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq
+### 🔵 TON
+UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ
 
-TON UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ
+### 🔺 TRON (TRC20)
+TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ
 
-TRON (TRC20) TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ
+### ⭐️ Stellar (XLM)
+GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ
 
-Stellar (XLM) GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ
-
-Bitcoin bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq
-
----
-
-## Developer
-
-**teri-farti — tf_game**
-
-- Website: https://teri-farti.github.io/tf_game_page/  
-- GitHub: https://github.com/teri-farti  
+### ₿ Bitcoin
+bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq
 
 ---
 
