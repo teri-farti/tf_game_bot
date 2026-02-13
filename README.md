@@ -56,10 +56,15 @@ If you want to support the development of tf_game:
 
 
 EVM (ETH / USDT / BNB / MATIC) 0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF
+
 Solana 3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq
+
 TON UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ
+
 TRON (TRC20) TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ
+
 Stellar (XLM) GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ
+
 Bitcoin bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq
 
 ---
@@ -77,7 +82,7 @@ Bitcoin bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq
 
 1. Install dependencies:
 
-pip install python-telegram-bot==20.7
+- pip install python-telegram-bot==20.7
 
 
 - Insert your bot token into main():
@@ -89,7 +94,7 @@ python bot.py
 
 
 
-Project Status
+## Project Status
 Active development
 The bot evolves alongside the tf_game ecosystem and will continue to expand with new features.
 
