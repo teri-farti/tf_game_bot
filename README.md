@@ -1,4 +1,4 @@
-# tf_game • Telegram Bot
+# tf_game - Telegram Bot
 
 ![Telegram Bot](https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=flat&logo=telegram&logoColor=white)
 ![Python 3.12+](https://img.shields.io/badge/Python%203.12%2B-3776AB?style=flat&logo=python&logoColor=white)
